@@ -15,7 +15,7 @@ const singletonActions = new Set(['publish', 'discardChanges', 'restore'])
 
 export default defineConfig({
   name: 'default',
-  title: 'NexSanity',
+  title: 'Neville Youth Initiative',
   basePath: '/studio',
   projectId: publicEnv.sanityProjectId,
   dataset: publicEnv.sanityDataset,
